@@ -1,4 +1,4 @@
-#### Hi, I'm Angela! 🌲
+### Hi, I'm Angela! 🌲
 
 I am a PhD researcher interested in understanding the molecular mechanisms of disease through computational and systems biology.
 
